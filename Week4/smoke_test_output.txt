@@ -1,0 +1,63 @@
+Loaded 4 employee(s) from data/employees.csv.
+\n=== EMPLOYEE MANAGEMENT SYSTEM ===
+1. Add New Employee
+2. View All Employees
+3. Search Employee
+4. Update Employee
+5. Delete Employee
+6. Generate Reports
+7. Save to File
+8. Load from File
+9. Exit
+Enter your choice: ID         Name                 Department       Position             Salary         Join Date   
+----------------------------------------------------------------------------------------------------
+E001       Alice Johnson        Engineering      Software Developer   ₹85000.00      2024-01-15  
+E002       Bob Wilson           Marketing        Manager              ₹95000.00      2024-01-10  
+E003       Carol Davis          HR               Specialist           ₹75000.00      2024-01-05  
+E004       David Brown          Engineering      Senior Developer     ₹105000.00     2024-01-12  
+\n=== EMPLOYEE MANAGEMENT SYSTEM ===
+1. Add New Employee
+2. View All Employees
+3. Search Employee
+4. Update Employee
+5. Delete Employee
+6. Generate Reports
+7. Save to File
+8. Load from File
+9. Exit
+Enter your choice: \n=== EMPLOYEE REPORTS ===
+Total employees: 4
+Total salary: ₹360000.00
+Average salary: ₹90000.00
+Highest salary: ₹105000.00 (David Brown)
+Lowest salary: ₹75000.00 (Carol Davis)
+\nDepartment-wise summary:
+Engineering: 2 employee(s), average salary ₹95000.00
+HR: 1 employee(s), average salary ₹75000.00
+Marketing: 1 employee(s), average salary ₹95000.00
+\n=== EMPLOYEE MANAGEMENT SYSTEM ===
+1. Add New Employee
+2. View All Employees
+3. Search Employee
+4. Update Employee
+5. Delete Employee
+6. Generate Reports
+7. Save to File
+8. Load from File
+9. Exit
+Enter your choice: \n1. Search by ID\n2. Search by Name\n3. Search by Department
+Enter choice: Enter department: ID         Name                 Department       Position             Salary         Join Date   
+----------------------------------------------------------------------------------------------------
+E001       Alice Johnson        Engineering      Software Developer   ₹85000.00      2024-01-15  
+E004       David Brown          Engineering      Senior Developer     ₹105000.00     2024-01-12  
+\n=== EMPLOYEE MANAGEMENT SYSTEM ===
+1. Add New Employee
+2. View All Employees
+3. Search Employee
+4. Update Employee
+5. Delete Employee
+6. Generate Reports
+7. Save to File
+8. Load from File
+9. Exit
+Enter your choice: Thank you for using the Employee Management System.
