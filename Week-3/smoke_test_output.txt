@@ -1,0 +1,59 @@
+Welcome! Sample books and members have been loaded.
+\n=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Exit
+Enter your choice: Enter title, author, or genre keyword: \n=== SEARCH RESULTS ===
+ISBN: 978-3-16-148410-0
+Title: Java Programming Guide
+Author: John Smith
+Genre: Programming
+Status: Available
+----------------------------------------
+ISBN: 978-0-13-468599-1
+Title: Effective Java
+Author: Joshua Bloch
+Genre: Programming
+Status: Available
+----------------------------------------
+\n=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Exit
+Enter your choice: \n=== BORROW BOOK ===
+Enter Member ID: Enter Book ISBN: Book borrowed successfully!
+\n=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Exit
+Enter your choice: \n=== RETURN BOOK ===
+Enter Member ID: Enter Book ISBN: Book returned successfully!
+\n=== LIBRARY MANAGEMENT SYSTEM ===
+1. Add New Book
+2. Register New Member
+3. Display All Books
+4. Display Available Books
+5. Search Books
+6. Borrow Book
+7. Return Book
+8. Display Members
+9. Exit
+Enter your choice: Thank you for using the Library Management System.
