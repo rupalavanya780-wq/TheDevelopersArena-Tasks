@@ -1,0 +1,47 @@
+@startuml
+abstract class Product {
+  - id: String
+  - name: String
+  - price: double
+  - stockQuantity: int
+  + calculateDiscount(): double
+  + getCategory(): String
+  + getFinalPrice(): double
+}
+class ElectronicsProduct
+class ClothingProduct
+class BookProduct
+Product <|-- ElectronicsProduct
+Product <|-- ClothingProduct
+Product <|-- BookProduct
+
+class ShoppingCart {
+  - items: List<CartItem>
+  + addItem(product, quantity): boolean
+  + removeItem(productId): boolean
+  + getTotalAmount(): double
+}
+class CartItem {
+  - product: Product
+  - quantity: int
+  + getItemTotal(): double
+}
+ShoppingCart "1" *-- "0..*" CartItem
+CartItem "*" --> "1" Product
+
+class Customer
+class Order {
+  - orderCounter: int {static}
+  - orderId: String
+  - finalAmount: double
+}
+class OrderManager
+interface PaymentMethod
+class UpiPayment
+class CardPayment
+PaymentMethod <|.. UpiPayment
+PaymentMethod <|.. CardPayment
+Order --> Customer
+Order --> PaymentMethod
+OrderManager "1" o-- "*" Order
+@enduml
